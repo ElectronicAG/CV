@@ -154,6 +154,17 @@ const TAG_LABELS = {
   api: "API",
   networking: "Networking",
   research: "Research",
+  monitoring: "Monitoring",
+  netdata: "Netdata",
+  raspberrypi: "Raspberry Pi",
+  ubuntu: "Ubuntu Server",
+  huawei: "Huawei",
+  mpls: "MPLS",
+  ospf: "OSPF",
+  ldp: "LDP",
+  snmpv3: "SNMPv3",
+  iperf3: "iPerf3",
+  ensp: "eNSP",
 };
 
 function labelFor(tag){
