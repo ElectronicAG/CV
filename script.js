@@ -165,6 +165,11 @@ const TAG_LABELS = {
   snmpv3: "SNMPv3",
   iperf3: "iPerf3",
   ensp: "eNSP",
+  gemini: "Gemini",
+  cli: "CLI",
+  rich: "Rich",
+  json: "JSON",
+  uv: "uv",
 };
 
 function labelFor(tag){
