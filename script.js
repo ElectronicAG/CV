@@ -170,6 +170,16 @@ const TAG_LABELS = {
   rich: "Rich",
   json: "JSON",
   uv: "uv",
+  automation: "Industrial Automation",
+  plc: "PLC",
+  siemens: "Siemens",
+  s7300: "S7-300",
+  step7: "STEP 7",
+  stl: "STL / AWL",
+  hmi: "HMI",
+  wincc: "WinCC flexible",
+  profibus: "PROFIBUS",
+  vfd: "VFD",
 };
 
 function labelFor(tag){
